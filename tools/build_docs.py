@@ -4,6 +4,7 @@
 用法：
     python3 tools/build_docs.py --app LIV --date 250529            # 產出到 Stage/LIV250529/
     python3 tools/build_docs.py --app LIV --date 250529 --check    # 只比對現有 HTML 的去標籤文字，不寫檔
+    python3 tools/build_docs.py --app KKB --date 261206 --only PrivacyPolicy,TermsOfUse   # 只產其中幾份
 
 規則（specs/02 §1、D4、D15、D16、P1–P3）：
 - 原稿只在 DocSources/<App>/，HTML 一律可重新產生。
@@ -200,6 +201,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--app", required=True, choices=sorted(APPS), help="App 代號")
     ap.add_argument("--date", required=True, help="目錄日期 yymmdd，如 250529 → Stage/LIV250529/")
     ap.add_argument("--check", action="store_true", help="只與 Stage 現有 HTML 比對去標籤文字，不寫檔")
+    ap.add_argument("--only", metavar="DOC[,DOC]", help=f"只產這幾份（{', '.join(DOCS)}）；原稿還沒齊的新 App 用，例 KKB 先產隱私權與條款")
     args = ap.parse_args(argv)
 
     if not re.fullmatch(r"\d{6}", args.date):
@@ -209,6 +211,12 @@ def main(argv: list[str] | None = None) -> int:
     template = load_template()
     updated = iso_date(args.date)
     plan = plan_outputs(args.app, args.date)
+    if args.only:
+        only = [d.strip() for d in args.only.split(",") if d.strip()]
+        unknown = [d for d in only if d not in DOCS]
+        if unknown:
+            ap.error(f"--only 不認得 {unknown}；可用 {list(DOCS)}")
+        plan = [p for p in plan if p[0] in only]
 
     missing = [src for _, _, src, _ in plan if not src.is_file()]
     if missing:

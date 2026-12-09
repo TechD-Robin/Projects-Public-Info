@@ -67,8 +67,10 @@ APPS: dict[str, dict[str, str | tuple[str, tuple[str, ...]]]] = {
         "TermsOfUse": "TermsOfUse211011_{lang}.html",
     },
     # Khoo Khoo Book — Config/App.xcconfig 三值（specs/02 §4），格式同 LIV
+    # AboutMe 也帶日期（2026-12-09，Robin 同意）：App 的網頁畫面有快取就一直用快取，換稿要換檔名才看得到。
+    # 日期跟目錄日期不同（同 QCC 的條款），換稿時改這裡、App 端跟著改日期；舊檔留著。
     "KKB": {
-        "AboutMe": "AboutMe_{lang}.html",
+        "AboutMe": "AboutMe_261209_{lang}.html",
         "PrivacyPolicy": "PrivacyPolicy_{date}_{lang}.html",
         "TermsOfUse": "TermsOfUse_{date}_{lang}.html",
     },

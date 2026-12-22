@@ -1,6 +1,6 @@
 ### Privacy Policy
 
-**Last updated**: 2026-12-06
+**Last updated**: 2026-12-22
 
 Thank you for using Khoo Khoo Book ("the app"). The app is built and maintained by one independent developer, Robin Hsu. This policy explains what data the app handles, where it is stored, and who can see it.
 
@@ -15,7 +15,7 @@ Everything you record in the app, including ledgers, accounts, transactions, amo
 - on your devices; and
 - in your own iCloud (if you have iCloud turned on), kept by Apple under your Apple Account and used to sync between your iPhone, iPad and Mac.
 
-The developer has no access to your iCloud and cannot see, change, restore or delete this data for you. The app does not require an account and never asks for personal information such as your name or email address.
+The developer has no access to your iCloud and cannot see, change, restore or delete this data for you. The app does not require an account and never asks for personal information such as your name or email address. For the exception when sharing with an invite code, see "Shared ledgers and shared piggy banks" below.
 
 ---
 
@@ -27,7 +27,9 @@ When you share a ledger or piggy bank with others, sharing works through Apple's
 - So that members' apps know which features they can use, the owner's purchase status (whether they have the full version, and when it expires) is stored with the shared ledger or piggy bank, and members can see it.
 - When you join a ledger someone else has shared, what you record in it can be seen by the owner and the other members.
 
-This data is also stored in iCloud, and the developer cannot see it.
+The contents of the ledger or piggy bank are also stored in iCloud, and the developer cannot see them.
+
+When you invite members with an invite code, or a member leaves a shared ledger, the two apps exchange a few short messages through a shared space in Apple's iCloud that is used only by this app; they are not publicly listed and contain no transactions, amounts or accounts. The developer does not use these messages and cannot tell from them who anyone is or which ledger it is.
 
 ---
 

@@ -71,7 +71,7 @@ APPS: dict[str, dict[str, str | tuple[str, tuple[str, ...]]]] = {
     # 日期跟目錄日期不同（同 QCC 的條款），換稿時改這裡、App 端跟著改日期；舊檔留著。
     "KKB": {
         "AboutMe": "AboutMe_261209_{lang}.html",
-        "PrivacyPolicy": "PrivacyPolicy_{date}_{lang}.html",
+        "PrivacyPolicy": "PrivacyPolicy_261222_{lang}.html",  # 2026-12-22 補邀請碼一段；舊的 261206 留著
         "TermsOfUse": "TermsOfUse_{date}_{lang}.html",
     },
 }
@@ -235,7 +235,8 @@ def main(argv: list[str] | None = None) -> int:
             fragment,
             title=TITLES[doc][lang],
             lang=HTML_LANG[lang],
-            updated=updated,
+            # 檔名自己帶日期（跟目錄不同）的，用檔名那個日期
+            updated=iso_date(m.group(1)) if (m := re.search(r"_(\d{6})_", name)) else updated,
             template=template,
         )
         target = out_dir / name

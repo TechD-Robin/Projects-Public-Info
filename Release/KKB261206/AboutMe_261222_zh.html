@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="updated" content="2026-12-22">
+  <title>關於我</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1d1d1f;
+  --muted: #6e6e73;
+  --rule: #d2d2d7;
+  --link: #0066cc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --fg: #f1f1f1;
+    --muted: #a1a1a6;
+    --rule: #3a3a3c;
+    --link: #80cbc4;
+  }
+}
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding: 1.25rem 1.25rem 2.5rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI",
+               "PingFang TC", "Hiragino Sans", "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+main { max-width: 800px; margin: 0 auto; }
+h1, h2, h3, h4, h5, h6 { color: var(--fg); line-height: 1.35; margin: 1.6em 0 0.6em; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.25rem; }
+h4, h5, h6 { font-size: 1.15rem; }
+main > :first-child { margin-top: 0; }
+p { margin: 0.75em 0; }
+ul, ol { padding-left: 1.5rem; margin: 0.75em 0; }
+li { margin: 0.4em 0; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5rem 0; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+<main>
+<p>會做這套記帳軟體，是因為我自己需要。以前用過的記帳軟體，總有些地方用起來不順手，或是少了我想要的功能。</p>
+<p>這也是我第一次從規劃到完成，都和 AI 一起做的 App。</p>
+<p>事情要從 2025 年年底說起。那時我想試的不只是「叫 AI 寫程式」，而是能不能整理出一套規則，不管交給哪一家的 AI，都能寫出幾乎一樣的程式碼。我先和 Gemini 一起反覆收斂規則，再拿 Claude 來對照驗證，慢慢磨到兩邊的結果都差不多。</p>
+<p>接著我用這套方法開發另一個 App。當時還不想讓 AI 直接動到我的專案，所以另外給它一個工作空間，寫好的程式碼由我自己放回專案、編譯，有問題再回頭一起討論修正。</p>
+<p>到了 2026 年年中，Anthropic 推出 Claude Fable 模型。我心想，如果它真的像新聞說的那麼厲害，不如就拿一個全新的 App 來試試看。於是我們一起討論，寫出一份還算完整的開發規格，然後就有了現在這套 Khoo Khoo Book。</p>
+<p>要做哪些功能、做成什麼樣子，都是我一項一項決定的。希望它用起來順手，也能幫到跟我有同樣需求的人。如果有任何問題，歡迎隨時聯繫我。</p>
+<p><strong>開發者：</strong>Robin Hsu</p>
+</main>
+</body>
+</html>

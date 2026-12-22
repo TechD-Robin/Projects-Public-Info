@@ -70,7 +70,7 @@ APPS: dict[str, dict[str, str | tuple[str, tuple[str, ...]]]] = {
     # AboutMe 也帶日期（2026-12-09，Robin 同意）：App 的網頁畫面有快取就一直用快取，換稿要換檔名才看得到。
     # 日期跟目錄日期不同（同 QCC 的條款），換稿時改這裡、App 端跟著改日期；舊檔留著。
     "KKB": {
-        "AboutMe": "AboutMe_261209_{lang}.html",
+        "AboutMe": "AboutMe_261222_{lang}.html",
         "PrivacyPolicy": "PrivacyPolicy_261222_{lang}.html",  # 2026-12-22 補邀請碼一段；舊的 261206 留著
         "TermsOfUse": "TermsOfUse_{date}_{lang}.html",
     },

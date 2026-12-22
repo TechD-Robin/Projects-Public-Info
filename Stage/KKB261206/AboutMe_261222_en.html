@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="updated" content="2026-12-22">
+  <title>About Me</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1d1d1f;
+  --muted: #6e6e73;
+  --rule: #d2d2d7;
+  --link: #0066cc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --fg: #f1f1f1;
+    --muted: #a1a1a6;
+    --rule: #3a3a3c;
+    --link: #80cbc4;
+  }
+}
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding: 1.25rem 1.25rem 2.5rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI",
+               "PingFang TC", "Hiragino Sans", "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+main { max-width: 800px; margin: 0 auto; }
+h1, h2, h3, h4, h5, h6 { color: var(--fg); line-height: 1.35; margin: 1.6em 0 0.6em; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.25rem; }
+h4, h5, h6 { font-size: 1.15rem; }
+main > :first-child { margin-top: 0; }
+p { margin: 0.75em 0; }
+ul, ol { padding-left: 1.5rem; margin: 0.75em 0; }
+li { margin: 0.4em 0; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5rem 0; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+<main>
+<p>I made this bookkeeping app because I needed it myself. The ones I had used before always had something that felt awkward, or were missing a feature I wanted.</p>
+<p>It is also the first app I have made together with AI all the way from planning to completion.</p>
+<p>It started in late 2025. What I wanted to try wasn't just "getting AI to write code". I wanted to see whether I could put together a set of rules that would lead any company's AI to write almost the same code. I worked with Gemini to refine the rules over and over, then used Claude to check them, until the results from both were about the same.</p>
+<p>Next I used this approach to develop another app. I wasn't ready to let AI touch my project directly, so I gave it a separate workspace. I put the finished code back into the project and compiled it myself, and when something went wrong, we went back to discuss and fix it.</p>
+<p>Then, in mid-2026, Anthropic released a model called Claude Fable. If it was really as good as the news said, I thought, why not try it on a brand-new app? So we talked it through and wrote a fairly complete development spec, and that became Khoo Khoo Book.</p>
+<p>Which features to build, and how they should work, I decided one by one. I hope the app feels comfortable to use and helps people with the same needs as mine. If you have any questions, feel free to get in touch.</p>
+<p><strong>Developer:</strong> Robin Hsu</p>
+</main>
+</body>
+</html>
